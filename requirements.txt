@@ -1,0 +1,15 @@
+# Install PyTorch first (CPU build is small; CUDA build is faster if you have an NVIDIA GPU):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# Then:
+#   pip install -r requirements.txt
+#
+# torch is listed here only so a plain `pip install -r requirements.txt` still works;
+# pip will skip it if a matching version is already installed.
+
+torch
+torchvision
+transformers
+ultralytics
+opencv-python
+numpy
+psutil
